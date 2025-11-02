@@ -1,0 +1,7 @@
+{
+  "name": "Culinary AI Assistant",
+  "description": "An intelligent recipe builder and interactive cooking assistant that generates personalized, step-by-step cooking guides based on the ingredients you provide. Features hands-free voice navigation for a seamless cooking experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
